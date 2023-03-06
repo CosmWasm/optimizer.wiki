@@ -9,6 +9,6 @@
    git add Makefile CHANGELOG.md README.md && git commit -m "Set version: $NEW_RUST_OPTIMIZER_VERSION"
    ```
 5. Use `make publish-x86_64` to publish the Intel/AMD version.
-6. Optionally, use `make publish-arm64` to build and publish the unofficial ARM version (can take a long time to build, on an Intel machine).
+6. Use `make publish-arm64` to build and publish the ARM versions (can take a long time to build on an Intel machine).
 7. `git tag "v$NEW_RUST_OPTIMIZER_VERSION"`
 8. `git push && git push --tags`
